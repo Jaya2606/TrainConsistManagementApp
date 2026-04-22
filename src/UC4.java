@@ -1,6 +1,6 @@
 import java.util.LinkedList;
 public class UC4 {
-    public class Trainconsistmanagementapp {
+    public class TrainConsistManagementApp {
 
         public static void main(String[] args) {
 
@@ -28,5 +28,4 @@ public class UC4 {
             System.out.println(trainConsist);
         }
     }
-
 }
